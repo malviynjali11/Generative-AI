@@ -1,0 +1,51 @@
+What is GenAI ?
+GenAI is a type of AI that creates new content -- such as text, images, music, or code -- by learning patterns from existing
+data, mimicking human creativity.
+
+AI >> ML >> DL >> GenAI (GenAI is subpart of all AI,ML,DL. DL is subpart of AI,ML. ML is subpart of AI. AI is universal)
+
+GenAI Impact Area ?
+1) Customer Support - First Chatbot handles the problem --> then 2nd layer is customer executive .
+2) Content Creation
+3) Education 
+4) Software Development 
+
+Is GenAI successfful ?
+Does it solve real world problems - Yes
+Is it useful on daily basis - Yes 
+Is it impacting the world economics - Yes 
+Is it creating new jobs - Yes 
+Is it accessible - Yes 
+
+Yes, GenAI is successfful technology .
+
+                  ||-------------------------------- Foundation Models --------------------------------||
+            User Perspective                                                                    Builder Perspective
+
+       - Prompt Engineering                                                            - RLHF (Reinforcement Learning
+       - RAG                                                                             with the help of Human feedback)
+       - AI Agents
+       - Vector Databases                                                              - Pretraining 
+                                                                                       - Quantization 
+         
+
+The Builder's Perspective : 
+1) Transformer Architecture 
+2) Types of Transformers - Encoder only (BERT), Decoder Only (GPT), Encoder and Decoder based (T5)
+3) Pretraining - Training Objectives, Tokenization Strategies, Training Strategies, Handling Challenges 
+4) Optimzation - Training Optimzation, Model compression, Optimzation Inference
+5) Fine Tuning : Task specific tuning (RLHF), Instruction tuning (PEFT), Continual Pretraining
+6) Evaluation 
+7) Deployment 
+
+The User's Perspective :
+
+1) Building Basic LLM Apps - Open Source vs Closed Source LLMs, Using LLM APIs, LangChain, HuggingFace, Ollama
+2) Prompt Engineering - is the art/ science of writing prompts .
+3) RAG 
+4) Fine-Tuning 
+5) Agents 
+6) LLMOps 
+7) Miscellaneous 
+
+Builder Side (Data Scienntist), User Side (Software Developers) and AI Engineer (intersection of both)
